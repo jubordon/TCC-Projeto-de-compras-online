@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Preencha as informações abaixo para ser validado seu pedido</h1>
+    <form>
+<div class="formulario">
+    <label for="nome"> Nome</label>
+    <input type="text" id="nome"class="input-padrão"required>
+
+    <label for="endereço">Endereço</label>
+    <input type="text" id="endereço"class="input-padrão"required>
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email"class="input-padrão"required placeholder="seuemail@dominio.com">
+     
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone"class="input-padrão"required placeholder="(xx)xxxxx xxxx">
+     
+    <label for="CPF">CPF</label>
+    <input type="text" id="nome"class="input-padrão"required>
+      
+    <label for ="mensagens">Observações</label>
+    <textarea cols="70" rows="10" id="mensagem" class="input-padrão"required></textarea>
+
+<legend> Como você prefere seu contato?</legend>
+<label for="radio email"> <input type="radio" name="contato" value="email" id="radio-email">Email</label>
+<label for="radio telefone"> <input type="radio" name="contato" value="Telefone" id="radio-telefone">Telefone</label>
+<label for="radio Whatssapp"> <input type="radio" name="contato" value="Whatssapp" id="radio-Whatssapp">Whatssapp</label>
+
+
+<fieldset>   
+</fieldset>
+<legend> Qual a forma de pagamento?</legend>
+<select> 
+    <option>Pix</option>
+    <option>Cartão/crédito</option>
+    <option>Cartão/dépito</option>
+</select> 
+
+</fieldset>
+ 
+<label class="checkbox"> <input type="checkbox" checked>Gostaria de receber mensagens por Email </label>
+<input type="submit" value="Confirmar Pedido">
+</fieldset>
+
+
+</div>
+</form>
+<footer>
+    <p class="copyinght">&copy; Copyright Formulário - 2025</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliações do Produto</title>
+
+    <a href="index4.html" class="btn-voltar">
+        <span class="setinha">↤ Voltar</span>
+       </a>
+  
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #55c85e;
+            padding: 20px;
+        }
+        .btn-voltar {
+  display: inline-block;
+  margin: 20px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #2b28cb;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-voltar:hover {
+  background-color: #7d7fd5;
+}
+
+.setinha {
+  font-size: 18px;
+}
+
+        h1 {
+            text-align: center;
+        }
+
+        .form-container, .comment {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1377e1;
+        }
+
+        .comment img {
+            max-width: 150px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .like-btn {
+            background: #28a745;
+            margin-right: 10px;
+        }
+
+        .like-btn:hover {
+            background: #1d7f32;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Avaliações dos Clientes</h1>
+
+    <div class="form-container">
+        <h3>Deixe sua Avaliação</h3>
+        <input type="text" id="nome" placeholder="Seu nome">
+        <textarea id="comentario" rows="4" placeholder="O que você achou do produto?" ></textarea>
+        <input type="file" id="foto" accept="image/*">
+        <button onclick="adicionarComentario()">Enviar Comentário</button>
+    </div>
+
+    <div id="lista-comentarios"></div>
+
+    <script>
+        function adicionarComentario() {
+            const nome = document.getElementById("nome").value;
+            const comentario = document.getElementById("comentario").value;
+            const fotoInput = document.getElementById("foto");
+
+            if (!nome || !comentario) {
+                alert("Por favor, preencha nome e comentário.");
+                return;
+            }
+
+            const div = document.createElement("div");
+            div.className = "comment";
+
+            let fotoURL = "";
+            if (fotoInput.files.length > 0) {
+                fotoURL = URL.createObjectURL(fotoInput.files[0]);
+            }
+
+            div.innerHTML = `
+                <h3>${nome}</h3>
+                <p>${comentario}</p>
+                ${fotoURL ? `<img src="${fotoURL}" alt="Foto enviada">` : ""}
+                <br>
+                <button class="like-btn" onclick="curtir(this)">👍 Curtir <span>0</span></button>
+            `;
+
+            document.getElementById("lista-comentarios").prepend(div);
+
+            // limpa campos após enviar
+            document.getElementById("nome").value = "";
+            document.getElementById("comentario").value = "";
+            document.getElementById("foto").value = "";
+        }
+
+        function curtir(botao) {
+            const span = botao.querySelector("span");
+            let likes = parseInt(span.innerText);
+            span.innerText = likes + 1;
+        }
+    </script>
+
+</body>
+</html>

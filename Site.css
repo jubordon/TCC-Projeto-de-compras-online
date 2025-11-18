@@ -1,0 +1,97 @@
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(13, 68, 164);
+    padding: 10px 20px;
+    color: aquamarine;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.container-esquerda {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+}
+
+.container-direita img {
+    width: 28px;
+    height: auto;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.container-direita img:hover {
+    transform: scale(1.1);
+}
+
+.lista-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.lista-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.lista-menu a:hover {
+    color: aquamarine;
+}
+
+.menu-botao {
+    display: none;
+}
+
+.menu-icone {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: white;
+    margin-left: 15px;
+}
+
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lista-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: black;
+        padding: 10px 0;
+        border-top: 1px solid cornflowerblue;
+        z-index: 999;
+    }
+
+    .menu-botao:checked ~ .lista-menu {
+        display: flex;
+    }
+
+    .menu-icone {
+        display: block;
+    }
+
+    .container-direita {
+        margin-top: 10px;
+    }
+}

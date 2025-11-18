@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabeçalho com Menu e Ícones</title>
+
+    <!-- Importa os ícones do Font Awesome -->
+    <!-- Essa biblioteca possui vários ícones prontos que podem ser usados com <i class="..."> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"&gt;
+
+    <!-- Arquivo CSS externo onde você vai estilizar o cabeçalho -->
+    <link rel="stylesheet" href="estilo2.css">
+    
+</head>
+<body>
+   
+<!-- Cabeçalho da página -->
+<header class="cabecalho">
+   
+    <!-- Container do lado esquerdo: logo + menu -->
+    <div class="container-esquerda">
+
+        <!-- Logo do site -->
+    <a href="#"><i class="fa-solid fa-user"></i></a>
+
+        <!-- Menu principal -->
+        <ul class="lista-menu">
+
+            <!-- ITEM 1: Programação -->
+            <li>
+                <!-- Ícone de código (fas = sólido, fa-code = ícone de código) -->
+             
+                <li>
+                    <!-- Ícone laptop/código -->
+                    <a href="#"><i class="fa-solid fa-envelope"></i>Pedido</a>
+
+                    <ul>
+                        <li><a href="pedido.html"><i class="fa-regular fa-envelope"></i>Faça seu pedido</a></i>
+                        <li><a href="pedidoEnviado.html"><i class="fa-solid fa-cloud"></i>Pedido enviado</a></li>
+                        <li><a href="tragetoriaProduto.html"><i class="fa-solid fa-calendar"></i>Tregetória do produto</a></li>
+                    </ul>
+                </li>
+    
+
+            <!-- ITEM 2: Front-end -->
+            <li>
+                <!-- Ícone laptop/código -->
+                <a href="#"><i class="fa-solid fa-truck"></i>Entrega</a>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-truck"></i>Entregando</a></li>
+                    <li><a href="#"><i class="fa-solid fa-house"></i>Chegou</a></li>
+                </ul>
+            </li>
+
+            <!-- ITEM 3: Infraestrutura -->
+            <li>
+                <a href="#"><i class="fa-regular fa-face-smile"></i>Avaliação</a>
+                <ul>
+            
+                    <li><a href="gostou.html"><i class="fa-solid fa-camera"></i>Tire foto</a></li>
+                    <li><a href="gostou.html"><i class="fa-solid fa-comment"></i>Comente</a></li>
+                    <li><a href="cabecalhoEntrega.html"><i class="fa-solid fa-thumbs-up"></i> Avalie</a></li>
+                    <li><a href="gostou.html"><i class="fa-regular fa-user"></i>Divulge</a></li>
+                </ul>
+            </li>
+
+            <!-- ITEM 4: Business -->
+
+    </div>
+
+    <!-- Container do lado direito: ícones de atalho -->
+    <div class="container-direita">
+        <!-- Ícone de coração -->
+        <a href="#"><i class="fas fa-heart"></i></a>
+        <!-- Ícone de home -->
+        <a href="#"><i class="fas fa-home"></i></a>
+        <!-- Ícone de usuário -->
+        <a href="#"><i class="fas fa-user"></i></a>
+    </div>
+</header>
+
+<main class="conteudo">
+    
+    <section class="introducao">
+        <h1>Faça sua primeira compra e ganhe um cupom de desconto!</h1>
+        <p>Tudo o que você presisa em um só lugar</p>
+        <img src="compras.jpg" alt="compras">
+    </section>
+
+    <section class="beneficios">
+        <h2>Por que comprar online?</h2>
+        <ul>
+            <li><i class="fa-solid fa-check"></i>Não precisa sair de casa;</li>
+            <li><i class="fa-solid fa-check"></i>Na maioria das vezes o produto é mais barato;</li>
+            <li><i class="fa-solid fa-check"></i>Economiza tempo;</li>
+        </ul>
+    </section>
+
+    <section class="Recursos">
+        <h2>Promoção</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="online.jpg" alt="online">
+                <h3>Com cupons de descontos </h3>
+                <p>Sempre preucurando o melhor para você cliente!</p>
+                <a href="cupons.html">Acesse!</a>
+            </div>
+
+            <div class="card">
+                <img src="van.jpg" alt="van">
+                <h3>Com nossos entregadores capacitados</h3>
+                <p>Sem danificar o produto!</p>
+                <a href="entrega.html">Acesse!</a>
+            </div>
+
+            <div class="card">
+                <img src="entrega.webp" alt="Entrega">
+                <h3>Sempre pensando em entregar o melhor para você</h3>
+                <p>De nós para ti</p>
+                <a href="chegou.html">Acesse!</a>
+            </div>
+        </div>
+
+    </section>
+</main>
+<footer class="rodape">
+    <div class="container-rodape">
+        <p> &copy;2025 - Todos os direitos reservados.</p>
+        <ul class="links-rodape">
+            <li> <a href="Política de Privacidade">Política de Privacidade</a></li>
+            <li> <a href="Termos de Uso">Termos de uso</a></li>
+            <li> <a href="contato.html">Contato</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>
